@@ -11,4 +11,10 @@ $string = array_map("trim", $string);
 echo "<pre>";
 print_r($string);
 echo "</pre>";  
+
+$string = array_filter($string, function($value) {
+    return $value != "";
+});
+
+echo "<pre>";
 ?>
