@@ -1,7 +1,7 @@
 <?php
 
-$file = fopen("input.txt", "r");
-$string = fread($file, filesize("input1.txt"));
+$file = fopen("input2.txt", "r");
+$string = fread($file, filesize("input2.txt"));
 fclose($file);
 
 $string = explode("\n", $string);
