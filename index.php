@@ -1,6 +1,6 @@
 <?php
 
-$file = fopen("input.txt", "r");
+$file = fopen("input1.txt", "r");
 $string = fread($file, filesize("input1.txt"));
 fclose($file);
 
